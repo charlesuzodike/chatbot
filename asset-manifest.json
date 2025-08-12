@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/charlesuzodike/chatbot.git/static/css/main.99ee9425.css",
+    "main.js": "/charlesuzodike/chatbot.git/static/js/main.bfac262a.js",
+    "static/js/453.5ba9be9e.chunk.js": "/charlesuzodike/chatbot.git/static/js/453.5ba9be9e.chunk.js",
+    "index.html": "/charlesuzodike/chatbot.git/index.html",
+    "main.99ee9425.css.map": "/charlesuzodike/chatbot.git/static/css/main.99ee9425.css.map",
+    "main.bfac262a.js.map": "/charlesuzodike/chatbot.git/static/js/main.bfac262a.js.map",
+    "453.5ba9be9e.chunk.js.map": "/charlesuzodike/chatbot.git/static/js/453.5ba9be9e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.99ee9425.css",
+    "static/js/main.bfac262a.js"
+  ]
+}
